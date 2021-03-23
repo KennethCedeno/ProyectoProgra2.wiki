@@ -23,6 +23,7 @@ dentro de la carpeta "dist" se encuentra el ejecutable así como las librerías 
 
 # Manual de Usuario
 
+![](C:\Users\Kenneth Cedeno\Desktop)
 
 Al iniciar el programa, encontrará una interfaz con los siguientes elementos: 9 botones, 4 espacios para 
 escribir, 3 listas expandibles y por último, la tabla donde verá los datos que guarde, la funcionalidad y
